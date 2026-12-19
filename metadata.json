@@ -1,0 +1,8 @@
+{
+  "name": "DEMO Lantera Mekarsari V 1.0 (19.12.2026)",
+  "description": "Layanan Administrasi Terpadu Kelurahan Mekarsari dengan sinkronisasi database real-time, asisten live chat AI, dan notifikasi pembaruan status pengajuan surat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

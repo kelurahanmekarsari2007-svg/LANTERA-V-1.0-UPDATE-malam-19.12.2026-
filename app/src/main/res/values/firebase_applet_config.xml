@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+    <string name="firestore_database_id" translatable="false">ai-studio-android-lanteram-b2ba76c7-3485-4288-8f96-900078385130</string>
+    <string name="recaptcha_site_key" translatable="false">6LdDKEsuAAAAAB7K-G037pBe2v_OV3j6KGFeeuny</string>
+</resources>
